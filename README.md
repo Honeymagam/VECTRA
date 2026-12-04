@@ -75,15 +75,18 @@ Reports measure embedding retrieval with Hit@5, Precision@5, MRR@5, and nDCG@5. 
 
 ## Architecture
 
+The detailed LearnSphere system component architecture, including presentation, API, application, intelligence, persistence, asynchronous processing, external provider, and deployment layers, is documented in [docs/LEARN_SPHERE_ARCHITECTURE.md](docs/LEARN_SPHERE_ARCHITECTURE.md).
+
 ```mermaid
-flowchart TD
- R[Learning resources] --> E[Extraction and chunking]
- E --> V[Vector memory and concept graph]
- V --> C[VECTRA reasoning core]
- C --> T[Adaptive tutor]
- T --> F[Feedback loop]
- F --> P[Revision and readiness]
- P --> D[Dashboard and adaptive tests]
+flowchart LR
+  learner["Learner / Educator"] --> frontend["React + TypeScript Frontend"]
+  frontend --> api["FastAPI REST API"]
+  api --> services["Tutoring, Retrieval, Practice and Analytics Services"]
+  services --> db["PostgreSQL + pgvector"]
+  services -.-> queue["Redis Task Queue"]
+  queue -.-> worker["Celery Indexing Worker"]
+  services -.-> embeddings["Embedding Provider"]
+  services -.-> llm["Configured LLM Provider"]
 ```
 
 ## Testing
