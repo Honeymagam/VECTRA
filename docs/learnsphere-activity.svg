@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="2480" viewBox="0 0 1400 2480">
+<defs>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#49627e"/></marker>
+ <style>
+  text{font-family:Arial,Helvetica,sans-serif;fill:#14243a}
+  .heading{font-size:31px;font-weight:700;fill:#123765}
+  .sub{font-size:15px;fill:#60738b}
+  .node{fill:#e4f2ff;stroke:#5686b5;stroke-width:2}
+  .soft{fill:#eff7ff;stroke:#7899bb;stroke-width:1.7}
+  .decision{fill:#e7f2ff;stroke:#477cae;stroke-width:2}
+  .success{fill:#dff5dc;stroke:#5a9b62;stroke-width:2}
+  .warn{fill:#ffead7;stroke:#ce8747;stroke-width:2}
+  .error{fill:#ffe5e5;stroke:#c45b5b;stroke-width:2}
+  .terminal{fill:#102f54;stroke:#102f54;stroke-width:2}
+  .line{fill:none;stroke:#49627e;stroke-width:2.5;marker-end:url(#arrow)}
+  .dash{fill:none;stroke:#7890aa;stroke-width:2;stroke-dasharray:7 6;marker-end:url(#arrow)}
+  .label{font-size:14px;font-weight:700;fill:#244a70}
+  .txt{font-size:17px;font-weight:700;text-anchor:middle}
+  .small{font-size:14px;text-anchor:middle;fill:#52677e}
+  .tag{font-size:13px;font-weight:700;fill:white}
+ </style>
+</defs>
+<rect width="1400" height="2480" fill="#fbfdff"/>
+<text x="700" y="58" text-anchor="middle" class="heading">LearnSphere — Activity Diagram</text>
+<text x="700" y="88" text-anchor="middle" class="sub">AI-Based Personalized Learning and Intelligent Tutoring System</text>
+<rect x="260" y="112" width="880" height="48" rx="9" fill="#103b6a"/>
+<text x="700" y="143" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Fig. 5.4  Activity Flow of LearnSphere</text>
+
+<!-- Start and learner request -->
+<circle cx="700" cy="198" r="13" fill="#111827"/>
+<path class="line" d="M700 211 V238"/>
+<rect x="480" y="240" width="440" height="62" rx="17" class="node"/>
+<text x="700" y="266" class="txt">Learner signs in to LearnSphere</text>
+<text x="700" y="288" class="small">JWT authentication and learner profile</text>
+<path class="line" d="M700 302 V332"/>
+<rect x="480" y="334" width="440" height="66" rx="17" class="node"/>
+<text x="700" y="361" class="txt">Select a topic or submit a learning request</text>
+<text x="700" y="384" class="small">Ask tutor • search resources • start practice</text>
+<path class="line" d="M700 400 V430"/>
+<rect x="240" y="432" width="920" height="145" rx="17" class="soft"/>
+<text x="700" y="461" class="txt">Gather learner context and learning evidence</text>
+<g>
+ <rect x="265" y="482" width="195" height="70" rx="12" class="node"/><text x="362" y="509" class="txt">Learner profile</text><text x="362" y="532" class="small">Goal • preferred topics</text>
+ <rect x="480" y="482" width="195" height="70" rx="12" class="node"/><text x="577" y="509" class="txt">Course resources</text><text x="577" y="532" class="small">Uploaded documents</text>
+ <rect x="695" y="482" width="195" height="70" rx="12" class="node"/><text x="792" y="509" class="txt">Concept evidence</text><text x="792" y="532" class="small">Retrieved top-5 chunks</text>
+ <rect x="910" y="482" width="225" height="70" rx="12" class="node"/><text x="1022" y="509" class="txt">Learning history</text><text x="1022" y="532" class="small">Mastery • attempts • mistakes</text>
+</g>
+<path class="line" d="M700 577 V610"/>
+<rect x="480" y="612" width="440" height="54" rx="14" class="node"/>
+<text x="700" y="645" class="txt">Retrieve relevant course material</text>
+<path class="line" d="M700 666 V697"/>
+<polygon points="700,697 860,760 700,823 540,760" class="decision"/>
+<text x="700" y="754" class="txt">Relevant course chunks</text><text x="700" y="777" class="txt">found?</text>
+<text x="882" y="750" class="label">No</text>
+<path class="line" d="M860 760 H1040 V860"/>
+<rect x="920" y="860" width="350" height="70" rx="15" class="warn"/>
+<text x="1095" y="888" class="txt">Ask learner to upload or</text><text x="1095" y="911" class="txt">select learning material</text>
+<path class="line" d="M1095 930 V960"/>
+<rect x="920" y="962" width="350" height="68" rx="15" class="node"/>
+<text x="1095" y="990" class="txt">Upload PDF / DOCX / TXT / CSV</text><text x="1095" y="1012" class="small">Validate type and file-size limit</text>
+<path class="line" d="M1095 1030 V1060"/>
+<polygon points="1095,1060 1200,1110 1095,1160 990,1110" class="decision"/>
+<text x="1095" y="1105" class="txt">Valid</text><text x="1095" y="1125" class="txt">file?</text>
+<text x="1218" y="1100" class="label">No</text>
+<path class="line" d="M1200 1110 H1300 V1200 H1180"/>
+<rect x="1010" y="1170" width="170" height="60" rx="14" class="error"/>
+<text x="1095" y="1207" class="txt">Show upload error</text>
+<path class="line" d="M1095 1230 V1260 H700 V1290"/>
+<text x="1120" y="1150" class="label">Yes</text>
+<path class="line" d="M1095 1160 V1290"/>
+<rect x="480" y="1292" width="440" height="66" rx="15" class="node"/>
+<text x="700" y="1319" class="txt">Store document and queue indexing task</text>
+<text x="700" y="1341" class="small">Redis broker → Celery worker</text>
+<path class="line" d="M700 1358 V1388"/>
+<rect x="480" y="1390" width="440" height="70" rx="15" class="node"/>
+<text x="700" y="1418" class="txt">Extract text, chunk and create embeddings</text>
+<text x="700" y="1442" class="small">Save indexed chunks in PostgreSQL / pgvector</text>
+<path class="line" d="M700 1460 V1490 H390 V1515"/>
+<text x="420" y="1480" class="label">Retry search</text>
+
+<!-- merge yes path -->
+<path class="line" d="M700 823 V850 H390 V1515"/>
+<text x="720" y="848" class="label">Yes</text>
+<rect x="170" y="1517" width="440" height="66" rx="15" class="node"/>
+<text x="390" y="1544" class="txt">Determine learner intent and proficiency</text>
+<text x="390" y="1567" class="small">Hint • formula • solve • revision • practice • learn</text>
+<path class="line" d="M390 1583 V1613"/>
+<polygon points="390,1613 560,1680 390,1747 220,1680" class="decision"/>
+<text x="390" y="1674" class="txt">Learner mastery</text><text x="390" y="1697" class="txt">level?</text>
+
+<!-- mastery branches -->
+<path class="line" d="M220 1680 H95 V1805 H170"/>
+<text x="110" y="1665" class="label">Below 40</text>
+<rect x="170" y="1807" width="270" height="62" rx="14" class="soft"/>
+<text x="305" y="1833" class="txt">Beginner explanation</text><text x="305" y="1855" class="small">Level 1</text>
+<path class="line" d="M390 1747 V1775 H650 V1805"/>
+<text x="540" y="1767" class="label">40–69</text>
+<rect x="510" y="1807" width="270" height="62" rx="14" class="soft"/>
+<text x="645" y="1833" class="txt">Intermediate explanation</text><text x="645" y="1855" class="small">Level 2</text>
+<path class="line" d="M560 1680 H880 V1805"/>
+<text x="825" y="1665" class="label">70 or above</text>
+<rect x="790" y="1807" width="270" height="62" rx="14" class="soft"/>
+<text x="925" y="1833" class="txt">Advanced explanation</text><text x="925" y="1855" class="small">Level 3</text>
+<path class="line" d="M305 1869 V1900 H645"/>
+<path class="line" d="M645 1869 V1900"/>
+<path class="line" d="M925 1869 V1900 H645"/>
+<rect x="430" y="1902" width="430" height="58" rx="14" class="node"/>
+<text x="645" y="1927" class="txt">Apply intent-specific hint / explanation cap</text><text x="645" y="1948" class="small">Hint requests are capped at level 1</text>
+<path class="line" d="M645 1960 V1990"/>
+<polygon points="645,1990 795,2050 645,2110 495,2050" class="decision"/>
+<text x="645" y="2045" class="txt">LLM provider</text><text x="645" y="2067" class="txt">configured?</text>
+<text x="815" y="2042" class="label">No</text>
+<path class="line" d="M795 2050 H1040 V2160"/>
+<rect x="900" y="2162" width="280" height="62" rx="14" class="error"/>
+<text x="1040" y="2188" class="txt">Tutor unavailable</text><text x="1040" y="2210" class="small">Return service configuration error</text>
+<text x="470" y="2038" class="label">Yes</text>
+<path class="line" d="M495 2050 H350 V2160"/>
+<rect x="130" y="2162" width="440" height="68" rx="15" class="node"/>
+<text x="350" y="2189" class="txt">Generate grounded tutor response</text><text x="350" y="2212" class="small">Retrieved excerpts + learner context → LLM</text>
+<path class="line" d="M350 2230 V2255"/>
+<rect x="130" y="2257" width="440" height="62" rx="15" class="success"/>
+<text x="350" y="2283" class="txt">Display answer, sources and next step</text><text x="350" y="2305" class="small">Recommend one guided practice question</text>
+<path class="line" d="M350 2319 V2340"/>
+<rect x="130" y="2342" width="440" height="58" rx="15" class="node"/>
+<text x="350" y="2367" class="txt">Learner submits practice answer</text><text x="350" y="2388" class="small">Grade answer and record attempt</text>
+
+<!-- practice result side and end -->
+<path class="line" d="M570 2370 H700 V2410"/>
+<polygon points="700,2410 810,2450 700,2490 590,2450" class="decision"/>
+<text x="700" y="2455" class="txt">Correct?</text>
+<path class="line" d="M810 2450 H950"/>
+<text x="855" y="2435" class="label">No</text>
+<rect x="950" y="2418" width="260" height="64" rx="14" class="warn"/>
+<text x="1080" y="2444" class="txt">Classify mistake</text><text x="1080" y="2466" class="small">Update mastery and revision data</text>
+<path class="line" d="M590 2450 H460 V2470"/>
+<text x="520" y="2435" class="label">Yes</text>
+<rect x="270" y="2470" width="380" height="55" rx="14" class="success"/>
+<text x="460" y="2503" class="txt">Update learner progress and analytics</text>
+<path class="line" d="M1080 2482 V2540 H460 V2525"/>
+<path class="line" d="M460 2525 V2550"/>
+<circle cx="460" cy="2570" r="13" fill="#fff" stroke="#111827" stroke-width="3"/><circle cx="460" cy="2570" r="7" fill="#111827"/>
+<text x="485" y="2576" font-size="16" font-weight="700">End / return to learner dashboard</text>
+</svg>
