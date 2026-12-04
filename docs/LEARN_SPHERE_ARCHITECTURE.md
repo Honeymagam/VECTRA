@@ -4,6 +4,12 @@
 
 The diagram follows the layered component style of the supplied reference and reflects the current VECTRA implementation.
 
+![LearnSphere system component architecture](learnsphere-architecture.svg)
+
+### Editable architecture source
+
+The Mermaid source below is retained for maintainers who want to revise or regenerate the diagram.
+
 ```mermaid
 flowchart LR
   subgraph client ["Presentation Layer — Learner and Educator Clients"]
