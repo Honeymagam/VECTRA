@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1240" viewBox="0 0 1800 1240">
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  <marker id="blueArr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker>
+  <marker id="tealArr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#0f766e"/></marker>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#1e293b}
+    .title{font-size:36px;font-weight:700;fill:#172554}
+    .subtitle{font-size:18px;fill:#64748b}
+    .layerTitle{font-size:17px;font-weight:700;fill:#172554;letter-spacing:.4px}
+    .layerSub{font-size:12px;fill:#64748b}
+    .nodeTitle{font-size:14px;font-weight:700}
+    .nodeSub{font-size:11px;fill:#64748b}
+    .small{font-size:11px;fill:#64748b}
+    .node{stroke:#a8b6c8;stroke-width:1.4;rx:12}
+    .edge{fill:none;stroke:#64748b;stroke-width:2;marker-end:url(#arr)}
+    .blueEdge{fill:none;stroke:#2563eb;stroke-width:2;marker-end:url(#blueArr)}
+    .tealEdge{fill:none;stroke:#0f766e;stroke-width:2;marker-end:url(#tealArr)}
+    .externalEdge{fill:none;stroke:#c2410c;stroke-width:2;stroke-dasharray:7 6;marker-end:url(#arr)}
+  </style>
+</defs>
+<rect width="1800" height="1240" fill="#fbfcfe"/>
+<text x="900" y="58" text-anchor="middle" class="title">LearnSphere</text>
+<text x="900" y="91" text-anchor="middle" class="subtitle">AI-Based Personalized Learning and Intelligent Tutoring System</text>
+<text x="900" y="119" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb" letter-spacing="1.5">SYSTEM COMPONENT ARCHITECTURE • REPOSITORY-ALIGNED VIEW</text>
+
+<!-- Presentation -->
+<rect x="55" y="150" width="1690" height="125" rx="18" fill="#f7fbff" stroke="#3b82f6" stroke-width="2"/>
+<text x="80" y="181" class="layerTitle">PRESENTATION LAYER • LEARNER / EDUCATOR CLIENTS</text>
+<text x="80" y="203" class="layerSub">React + TypeScript + Vite single-page web application</text>
+<g>
+<rect class="node" x="80" y="220" width="290" height="42" fill="#e8f1ff"/><text x="225" y="238" text-anchor="middle" class="nodeTitle">Learner Portal</text><text x="225" y="253" text-anchor="middle" class="nodeSub">Sign in • Profile • Goals</text>
+<rect class="node" x="395" y="220" width="290" height="42" fill="#e8f1ff"/><text x="540" y="238" text-anchor="middle" class="nodeTitle">Learning Workspace</text><text x="540" y="253" text-anchor="middle" class="nodeSub">Resources • Upload • Search</text>
+<rect class="node" x="710" y="220" width="290" height="42" fill="#e8f1ff"/><text x="855" y="238" text-anchor="middle" class="nodeTitle">AI Tutor Interface</text><text x="855" y="253" text-anchor="middle" class="nodeSub">Chat • Hints • Explanations</text>
+<rect class="node" x="1025" y="220" width="290" height="42" fill="#e8f1ff"/><text x="1170" y="238" text-anchor="middle" class="nodeTitle">Practice &amp; Assessments</text><text x="1170" y="253" text-anchor="middle" class="nodeSub">Practice • Mock tests • Review</text>
+<rect class="node" x="1340" y="220" width="380" height="42" fill="#e8f1ff"/><text x="1530" y="238" text-anchor="middle" class="nodeTitle">Insights Dashboard</text><text x="1530" y="253" text-anchor="middle" class="nodeSub">Mastery • Readiness • Analytics</text>
+</g>
+
+<!-- API -->
+<rect x="55" y="310" width="1690" height="130" rx="18" fill="#f7faff" stroke="#2563eb" stroke-width="2"/>
+<text x="80" y="341" class="layerTitle">API LAYER • FASTAPI APPLICATION</text>
+<text x="80" y="363" class="layerSub">REST endpoints • Pydantic validation • JWT bearer authentication • role-based authorization</text>
+<g>
+<rect class="node" x="80" y="380" width="245" height="48" fill="#dbeafe"/><text x="202" y="399" text-anchor="middle" class="nodeTitle">Auth &amp; Profile API</text><text x="202" y="416" text-anchor="middle" class="nodeSub">Register • Login • Refresh</text>
+<rect class="node" x="350" y="380" width="245" height="48" fill="#dbeafe"/><text x="472" y="399" text-anchor="middle" class="nodeTitle">Knowledge API</text><text x="472" y="416" text-anchor="middle" class="nodeSub">Upload • List • Delete • Search</text>
+<rect class="node" x="620" y="380" width="245" height="48" fill="#dbeafe"/><text x="742" y="399" text-anchor="middle" class="nodeTitle">Tutor API</text><text x="742" y="416" text-anchor="middle" class="nodeSub">Chat • Hint • Explain</text>
+<rect class="node" x="890" y="380" width="245" height="48" fill="#dbeafe"/><text x="1012" y="399" text-anchor="middle" class="nodeTitle">Learning API</text><text x="1012" y="416" text-anchor="middle" class="nodeSub">Practice • Attempts • Revision</text>
+<rect class="node" x="1160" y="380" width="245" height="48" fill="#dbeafe"/><text x="1282" y="399" text-anchor="middle" class="nodeTitle">Assessment API</text><text x="1282" y="416" text-anchor="middle" class="nodeSub">Mock tests • Grading</text>
+<rect class="node" x="1430" y="380" width="290" height="48" fill="#dbeafe"/><text x="1575" y="399" text-anchor="middle" class="nodeTitle">Analytics API</text><text x="1575" y="416" text-anchor="middle" class="nodeSub">Overview • Mistakes • Readiness</text>
+</g>
+
+<!-- Application service -->
+<rect x="55" y="475" width="1090" height="245" rx="18" fill="#f5fffc" stroke="#0f766e" stroke-width="2"/>
+<text x="80" y="506" class="layerTitle">APPLICATION SERVICE LAYER</text>
+<text x="80" y="528" class="layerSub">FastAPI route handlers and reusable business-logic modules</text>
+<g>
+<rect class="node" x="80" y="548" width="240" height="68" fill="#dbfaf3"/><text x="200" y="576" text-anchor="middle" class="nodeTitle">Identity &amp; Access</text><text x="200" y="596" text-anchor="middle" class="nodeSub">Users • Roles • Profiles</text>
+<rect class="node" x="340" y="548" width="240" height="68" fill="#dbfaf3"/><text x="460" y="576" text-anchor="middle" class="nodeTitle">Knowledge Ingestion</text><text x="460" y="596" text-anchor="middle" class="nodeSub">PDF • DOCX • TXT • CSV</text>
+<rect class="node" x="600" y="548" width="240" height="68" fill="#dbfaf3"/><text x="720" y="576" text-anchor="middle" class="nodeTitle">Retrieval Service</text><text x="720" y="596" text-anchor="middle" class="nodeSub">Chunking • Embeddings • Top-K</text>
+<rect class="node" x="860" y="548" width="255" height="68" fill="#dbfaf3"/><text x="987" y="576" text-anchor="middle" class="nodeTitle">Tutor &amp; Reasoning</text><text x="987" y="596" text-anchor="middle" class="nodeSub">RAG context • Intent • Guidance</text>
+<rect class="node" x="80" y="635" width="240" height="60" fill="#dbfaf3"/><text x="200" y="660" text-anchor="middle" class="nodeTitle">Practice Engine</text><text x="200" y="679" text-anchor="middle" class="nodeSub">Question sessions • Feedback</text>
+<rect class="node" x="340" y="635" width="240" height="60" fill="#dbfaf3"/><text x="460" y="660" text-anchor="middle" class="nodeTitle">Assessment Engine</text><text x="460" y="679" text-anchor="middle" class="nodeSub">Mock tests • Grading</text>
+<rect class="node" x="600" y="635" width="240" height="60" fill="#dbfaf3"/><text x="720" y="660" text-anchor="middle" class="nodeTitle">Learner State Service</text><text x="720" y="679" text-anchor="middle" class="nodeSub">Mastery • Mistake analysis</text>
+<rect class="node" x="860" y="635" width="255" height="60" fill="#dbfaf3"/><text x="987" y="660" text-anchor="middle" class="nodeTitle">Revision &amp; Readiness</text><text x="987" y="679" text-anchor="middle" class="nodeSub">Plans • Readiness score</text>
+</g>
+
+<!-- External -->
+<rect x="1180" y="475" width="565" height="245" rx="18" fill="#fffaf2" stroke="#c2410c" stroke-width="2"/>
+<text x="1205" y="506" class="layerTitle">EXTERNAL / INFRASTRUCTURE SERVICES</text>
+<text x="1205" y="528" class="layerSub">Configured providers and asynchronous processing</text>
+<rect class="node" x="1205" y="548" width="245" height="68" fill="#fff2cf"/><text x="1327" y="576" text-anchor="middle" class="nodeTitle">Embedding Provider</text><text x="1327" y="596" text-anchor="middle" class="nodeSub">NVIDIA-compatible API or baseline</text>
+<rect class="node" x="1470" y="548" width="245" height="68" fill="#fff2cf"/><text x="1592" y="576" text-anchor="middle" class="nodeTitle">LLM Provider</text><text x="1592" y="596" text-anchor="middle" class="nodeSub">Gemini-compatible API when configured</text>
+<rect class="node" x="1205" y="635" width="245" height="60" fill="#fff2cf"/><text x="1327" y="660" text-anchor="middle" class="nodeTitle">Redis Broker</text><text x="1327" y="679" text-anchor="middle" class="nodeSub">Celery task queue</text>
+<rect class="node" x="1470" y="635" width="245" height="60" fill="#fff2cf"/><text x="1592" y="660" text-anchor="middle" class="nodeTitle">Celery Worker</text><text x="1592" y="679" text-anchor="middle" class="nodeSub">Background document indexing</text>
+
+<!-- Intelligence -->
+<rect x="55" y="755" width="1090" height="205" rx="18" fill="#fbf9ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="80" y="786" class="layerTitle">INTELLIGENCE LAYER • RETRIEVAL + ADAPTIVE LEARNING</text>
+<text x="80" y="808" class="layerSub">Retrieval-augmented tutoring and deterministic learner-state calculations</text>
+<g>
+<rect class="node" x="80" y="828" width="240" height="55" fill="#f0eaff"/><text x="200" y="850" text-anchor="middle" class="nodeTitle">Document Processing</text><text x="200" y="869" text-anchor="middle" class="nodeSub">Extraction • Chunking • Indexing</text>
+<rect class="node" x="340" y="828" width="240" height="55" fill="#f0eaff"/><text x="460" y="850" text-anchor="middle" class="nodeTitle">Vector Retrieval</text><text x="460" y="869" text-anchor="middle" class="nodeSub">Query embedding • Cosine ranking</text>
+<rect class="node" x="600" y="828" width="240" height="55" fill="#f0eaff"/><text x="720" y="850" text-anchor="middle" class="nodeTitle">Reasoning Planner</text><text x="720" y="869" text-anchor="middle" class="nodeSub">Intent rules • Proficiency level</text>
+<rect class="node" x="860" y="828" width="255" height="55" fill="#f0eaff"/><text x="987" y="850" text-anchor="middle" class="nodeTitle">Personalized Tutor</text><text x="987" y="869" text-anchor="middle" class="nodeSub">Retrieved excerpts • Progressive hints</text>
+<rect class="node" x="80" y="897" width="240" height="48" fill="#f0eaff"/><text x="200" y="916" text-anchor="middle" class="nodeTitle">Concept Graph</text><text x="200" y="933" text-anchor="middle" class="nodeSub">Prerequisites • Related concepts</text>
+<rect class="node" x="340" y="897" width="240" height="48" fill="#f0eaff"/><text x="460" y="916" text-anchor="middle" class="nodeTitle">Learning Analytics</text><text x="460" y="933" text-anchor="middle" class="nodeSub">Accuracy • Speed • Mastery</text>
+<rect class="node" x="600" y="897" width="240" height="48" fill="#f0eaff"/><text x="720" y="916" text-anchor="middle" class="nodeTitle">Mistake Analysis</text><text x="720" y="933" text-anchor="middle" class="nodeSub">Conceptual • Time • Guessing</text>
+<rect class="node" x="860" y="897" width="255" height="48" fill="#f0eaff"/><text x="987" y="916" text-anchor="middle" class="nodeTitle">Revision Recommendations</text><text x="987" y="933" text-anchor="middle" class="nodeSub">Prioritized learner actions</text>
+</g>
+
+<!-- Persistence -->
+<rect x="55" y="995" width="1090" height="190" rx="18" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<text x="80" y="1026" class="layerTitle">PERSISTENCE LAYER • POSTGRESQL + PGVECTOR</text>
+<text x="80" y="1048" class="layerSub">SQLAlchemy entities • Alembic migrations • durable relational and vector records</text>
+<rect class="node" x="80" y="1068" width="240" height="58" fill="#f1f5f9"/><text x="200" y="1091" text-anchor="middle" class="nodeTitle">Identity Data</text><text x="200" y="1110" text-anchor="middle" class="nodeSub">Users • Roles • Profiles</text>
+<rect class="node" x="340" y="1068" width="240" height="58" fill="#f1f5f9"/><text x="460" y="1091" text-anchor="middle" class="nodeTitle">Knowledge Store</text><text x="460" y="1110" text-anchor="middle" class="nodeSub">Documents • Chunks • Embeddings</text>
+<rect class="node" x="600" y="1068" width="240" height="58" fill="#f1f5f9"/><text x="720" y="1091" text-anchor="middle" class="nodeTitle">Learning Records</text><text x="720" y="1110" text-anchor="middle" class="nodeSub">Questions • Attempts • Sessions</text>
+<rect class="node" x="860" y="1068" width="255" height="58" fill="#f1f5f9"/><text x="987" y="1091" text-anchor="middle" class="nodeTitle">Adaptation Data</text><text x="987" y="1110" text-anchor="middle" class="nodeSub">Mistakes • Revision • Readiness</text>
+<rect class="node" x="235" y="1140" width="730" height="32" fill="#e2e8f0"/><text x="600" y="1161" text-anchor="middle" class="nodeTitle">PostgreSQL 16 • pgvector • cosine similarity indexes</text>
+
+<!-- Deployment -->
+<rect x="1180" y="755" width="565" height="430" rx="18" fill="#fff7f8" stroke="#be123c" stroke-width="2"/>
+<text x="1205" y="786" class="layerTitle">DEPLOYMENT &amp; RUNTIME LAYER</text>
+<text x="1205" y="808" class="layerSub">Docker Compose stack • optional Vercel frontend hosting</text>
+<rect class="node" x="1205" y="830" width="245" height="58" fill="#ffe8e9"/><text x="1327" y="852" text-anchor="middle" class="nodeTitle">Frontend Container</text><text x="1327" y="871" text-anchor="middle" class="nodeSub">Nginx • Static React build</text>
+<rect class="node" x="1470" y="830" width="245" height="58" fill="#ffe8e9"/><text x="1592" y="852" text-anchor="middle" class="nodeTitle">Backend Container</text><text x="1592" y="871" text-anchor="middle" class="nodeSub">Uvicorn • FastAPI</text>
+<rect class="node" x="1205" y="910" width="245" height="58" fill="#ffe8e9"/><text x="1327" y="932" text-anchor="middle" class="nodeTitle">Worker Container</text><text x="1327" y="951" text-anchor="middle" class="nodeSub">Celery • Indexing jobs</text>
+<rect class="node" x="1470" y="910" width="245" height="58" fill="#ffe8e9"/><text x="1592" y="932" text-anchor="middle" class="nodeTitle">Postgres Container</text><text x="1592" y="951" text-anchor="middle" class="nodeSub">pgvector / PostgreSQL 16</text>
+<rect class="node" x="1205" y="990" width="245" height="58" fill="#ffe8e9"/><text x="1327" y="1012" text-anchor="middle" class="nodeTitle">Redis Container</text><text x="1327" y="1031" text-anchor="middle" class="nodeSub">Queue • Result backend</text>
+<rect class="node" x="1470" y="990" width="245" height="58" fill="#ffe8e9"/><text x="1592" y="1012" text-anchor="middle" class="nodeTitle">Persistent Volumes</text><text x="1592" y="1031" text-anchor="middle" class="nodeSub">Database • Uploads • Redis</text>
+<rect class="node" x="1205" y="1070" width="510" height="82" fill="#ffe8e9"/><text x="1460" y="1100" text-anchor="middle" class="nodeTitle">External Deployment Option</text><text x="1460" y="1124" text-anchor="middle" class="nodeSub">Vercel serves frontend; backend, database, Redis and worker remain separately hosted</text>
+
+<!-- Flow arrows in whitespace -->
+<path class="blueEdge" d="M900 275 V305"/><text x="916" y="295" class="small">HTTPS / JSON</text>
+<path class="blueEdge" d="M900 440 V470"/><text x="916" y="460" class="small">Validated API calls</text>
+<path class="tealEdge" d="M720 720 V750"/><text x="735" y="741" class="small">service outputs</text>
+<path class="edge" d="M460 883 V990"/><text x="475" y="950" class="small">indexed chunks</text>
+<path class="edge" d="M720 883 V990"/><text x="735" y="950" class="small">learner state</text>
+<path class="externalEdge" d="M840 570 C980 530 1100 530 1205 570"/><text x="1040" y="527" class="small">Embedding requests</text>
+<path class="externalEdge" d="M1115 585 C1270 585 1370 585 1470 585"/><text x="1290" y="573" class="small">LLM requests / responses</text>
+<path class="externalEdge" d="M1450 665 H1460 V665 H1470"/><text x="1460" y="650" text-anchor="middle" class="small">Queued jobs</text>
+<path class="edge" d="M1592 695 V820"/><text x="1608" y="765" class="small">Worker runtime</text>
+<path class="edge" d="M1592 968 V980"/><text x="1608" y="980" class="small">Storage</text>
+<path class="edge" d="M1327 968 V980"/>
+<path class="edge" d="M1592 1048 V1060"/>
+<path class="edge" d="M1327 1048 V1060"/>
+
+<text x="60" y="1215" class="small">Legend: solid arrows = request / data flow • dashed arrows = external provider or asynchronous task flow</text>
+<text x="1740" y="1215" text-anchor="end" class="small">LearnSphere • Honeymagam/VECTRA</text>
+</svg>
